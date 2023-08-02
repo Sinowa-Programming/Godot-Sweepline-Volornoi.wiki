@@ -1,7 +1,7 @@
 ## Operation through scripts
 You can generate a volornoi diagram through code using this plugin.
-All examples taken from generation_through_script.gd
-### To call the poisson (pseudo-random point generation) algorithm:
+All examples taken from [gen_script.gd](https://github.com/Sinowa-Programming/Godot-Sweepline-Volornoi/blob/main/Volornoi%20Example/generation%20through%20script/gen_script.gd)
+### To call the Poisson (pseudo-random point generation) algorithm:
 ```GDScript
 Volornoi.poisson(radius, tries, size) -> Array	# Create the points
 ```
@@ -47,7 +47,7 @@ Volornoi.volornoi(points, size) -> Dictionary
 }
 ```
 
-### To save an svg file
+### To save an SVG file
 ```GDScript
 Volornoi.save_as_svg(color_map : Dictionary, size : Array, save_location :  String) -> void
 ```
@@ -67,7 +67,7 @@ Volornoi.save_as_svg(color_map : Dictionary, size : Array, save_location :  Stri
     ],
 }
 ```
-* Array size -  The size of the svg file
+* Array size -  The dimensions of the SVG file
 * * Ex: ```[100,100]```
-* String save_location - The save location of the svg file
+* String save_location - The save location of the SVG file
 * * Ex: ```res://random/save/loc/map.svg```
