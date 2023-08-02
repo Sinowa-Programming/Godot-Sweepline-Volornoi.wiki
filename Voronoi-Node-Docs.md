@@ -1,4 +1,5 @@
 # Operation by using the Volornoi node
+An example of this node usage is in the [walking example](https://github.com/Sinowa-Programming/Godot-Sweepline-Volornoi/tree/main/Volornoi%20Example/walking_example), where you click to make a sprite move between cells.
 
 ## Create a new diagram
 * select a parent node
@@ -9,7 +10,7 @@
 
 ## Add points
 * Click inside of the red square to add points
-* Use the **'Generate Field of Points'** button to get a set of points using poisson disk sampling 
+* Use the **'Generate Field of Points'** button to get a set of points using Poisson disk sampling 
 
 ## Remove points
 * Right click on the point
@@ -17,7 +18,7 @@
 
 ## Process Points
 ### 'Generate a color lookup diagram' button
-* Creates an svg file that reflects the Voronoi diagram
+* Creates an SVG file that reflects the Voronoi diagram
 ### 'Create Polygon Cells' button
 * Creates a child node that has a polygon node for each cell in the Voronoi diagram
 
@@ -28,8 +29,8 @@
 
 
 ## Saving/Loading
-* You can save the diagram to a json file using the **'Save Selected Diagram'**
-* You can load the diagram from a json file using the **'Load Selected Diagram'**
+* You can save the diagram to a JSON file using the **'Save Selected Diagram'**
+* You can load the diagram from a JSON file using the **'Load Selected Diagram'**
 
 ## Graph Display
 * The **'Show Graph'** toggle toggles the visibility of the diagram.
