@@ -1,7 +1,7 @@
 # Godot Sweepline Volornoi Addon Wiki
 ## Docs
 #### [Link to Documentation on using the provided voronoi node](doc/link)
-#### [Link to Documentation on using addon though scripting](doc/link)
+#### [Link to Documentation on using addon though scripting](https://github.com/Sinowa-Programming/Godot-Sweepline-Volornoi/wiki/Scripting-Docs)
 
 ## FAQ
 * Q: **I have a set of points that are not generating correctly. What should I do?**
