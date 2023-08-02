@@ -1,6 +1,6 @@
 # Godot Sweepline Volornoi Addon Wiki
 ## Docs
-#### [Link to Documentation on using the provided voronoi node](doc/link)
+#### [Link to Documentation on using the provided voronoi node](https://github.com/Sinowa-Programming/Godot-Sweepline-Volornoi/wiki/Voronoi-Node-Docs)
 #### [Link to Documentation on using addon though scripting](https://github.com/Sinowa-Programming/Godot-Sweepline-Volornoi/wiki/Scripting-Docs)
 
 ## FAQ
